@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <title>Blob Cursor</title>
+  <style>
+    body { margin: 0; overflow: hidden; background: #0f0f23; cursor: none; }
+    .blob { position: absolute; width: 40px; height: 40px; background: #ff006e; border-radius: 50%; pointer-events: none; transform: translate(-50%, -50%); transition: 0.1s; mix-blend-mode: difference; }
+  </style>
+</head>
+<body>
+  <div class="blob" id="blob"></div>
+  <script>
+    document.addEventListener('mousemove', e => {
+      const blob = document.getElementById('blob');
+      blob.style.left = e.clientX + 'px';
+      blob.style.top = e.clientY + 'px';
+    });
+  </script>
+</body>
+</html>
